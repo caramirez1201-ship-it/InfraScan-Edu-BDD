@@ -1,4 +1,3 @@
-#language: es
 Característica: Registro y configuración de instituciones y evaluaciones (EP02)
   Como director de una institución educativa
   Quiero registrar los datos de mi colegio, su ubicación y los ambientes a inspeccionar
