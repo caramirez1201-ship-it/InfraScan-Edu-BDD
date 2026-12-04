@@ -1,4 +1,3 @@
-#language: es
 Característica: Gestión de suscripciones y planes de servicio (EP01)
   Como director de una institución educativa en InfraScan Edu
   Quiero visualizar, seleccionar, pagar y consultar el estado de mi suscripción
