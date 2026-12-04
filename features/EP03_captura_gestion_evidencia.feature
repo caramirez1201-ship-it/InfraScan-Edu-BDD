@@ -1,4 +1,3 @@
-#language: es
 Característica: Captura y gestión de evidencia fotográfica (EP03)
   Como responsable de la evaluación en InfraScan Edu
   Quiero seleccionar ambientes, capturar o cargar fotografías y gestionarlas
