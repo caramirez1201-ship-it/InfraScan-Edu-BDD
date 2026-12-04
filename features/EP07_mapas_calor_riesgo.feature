@@ -1,4 +1,3 @@
-
 Característica: Generación y visualización de mapas de calor de riesgo (EP07)
   Como ingeniero civil y director de institución educativa
   Quiero generar, visualizar, consultar, filtrar y descargar mapas de calor de riesgo
